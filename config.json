@@ -1,0 +1,7 @@
+{
+    "email": "your-email@example.com",
+    "password": "your-email-password",
+    "smtp_server": "smtp.example.com",
+    "smtp_port": 587,
+    "recipient": "recipient@example.com"
+}
